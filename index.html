@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juego de Cartas MyPortafolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <header>
+            <h1>juego</h1>
+            <p class="subtitle">Encuentra los pares</p>
+        </header>
+
+        <div class="stats">
+            <div class="stat">
+                <span class="stat-label">Movimientos</span>
+                <span id="moves" class="stat-value">0</span>
+            </div>
+            <div class="stat">
+                <span class="stat-label">Tiempo</span>
+                <span id="timer" class="stat-value">00:00</span>
+            </div>
+            <div class="stat">
+                <span class="stat-label">Pares</span>
+                <span id="pairs" class="stat-value">0/8</span>
+            </div>
+        </div>
+
+        <div class="game-board" id="gameBoard">
+            <!-- Las cartas se generan con JavaScript -->
+        </div>
+
+        <div class="controls">
+            <button id="restartBtn" class="btn">
+                <span>🔄</span> Reiniciar
+            </button>
+        </div>
+
+        <div class="win-message" id="winMessage">
+            <div class="win-content">
+                <h2>¡Felicidades!</h2>
+                <p>Completaste el juego en</p>
+                <p class="final-stats">
+                    <span id="finalMoves">0</span> movimientos<br>
+                    <span id="finalTime">00:00</span>
+                </p>
+                <button id="playAgainBtn" class="btn-primary">Jugar de nuevo</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
